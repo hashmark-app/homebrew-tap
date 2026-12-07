@@ -1,6 +1,6 @@
 cask "hashmark" do
-  version "1.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "1.0.1"
+  sha256 "cfc9b1c544d0eb5301864a5097f85e07b444ead79ab5b71a81c1ffa2dffbc1b9"
 
   url "https://github.com/hashmark-app/hashmark/releases/download/v#{version}/Hashmark.dmg",
       verified: "github.com/hashmark-app/hashmark/"
