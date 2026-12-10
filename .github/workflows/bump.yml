@@ -19,9 +19,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          tag=$(gh release view --repo hashmark-app/hashmark --json tagName --jq .tagName) || { echo "No release yet"; exit 0; }
+          tag=$(gh release view --repo shipyard-media/hashmark --json tagName --jq .tagName) || { echo "No release yet"; exit 0; }
           version="${tag#v}"
-          gh release download "$tag" --repo hashmark-app/hashmark --pattern Hashmark.dmg --dir "$RUNNER_TEMP"
+          gh release download "$tag" --repo shipyard-media/hashmark --pattern Hashmark.dmg --dir "$RUNNER_TEMP"
           sha=$(sha256sum "$RUNNER_TEMP/Hashmark.dmg" | cut -d' ' -f1)
           if grep -q "^  version \"$version\"$" Casks/hashmark.rb && grep -q "^  sha256 \"$sha\"$" Casks/hashmark.rb; then
             echo "Already at $version"

@@ -1,12 +1,12 @@
 # Hashmark Homebrew tap
 
 ```sh
-brew install --cask hashmark-app/tap/hashmark
+brew install --cask shipyard-media/tap/hashmark
 ```
 
 Installs [Hashmark](https://hashmarkmd.com), the free, open source Markdown editor for Mac, together with
 the `hashmark` command. The cask uses the signed and notarized download from
-[GitHub Releases](https://github.com/hashmark-app/hashmark/releases).
+[GitHub Releases](https://github.com/shipyard-media/hashmark/releases).
 
 Update with `brew upgrade --cask hashmark`. Uninstall with `brew uninstall --cask hashmark`.
 
